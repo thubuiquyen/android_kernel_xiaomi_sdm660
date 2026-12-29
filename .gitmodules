@@ -1,0 +1,7 @@
+[submodule "KernelSU"]
+	path = KernelSU
+	url = https://git.nya.shirkneko.top:20003/shirkneko/SukiSU
+	branch = builtin
+[submodule "NoMount"]
+	path = NoMount
+	url = git@github.com:maxsteeel/nomount

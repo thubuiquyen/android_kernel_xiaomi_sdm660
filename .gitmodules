@@ -4,4 +4,4 @@
 	branch = builtin
 [submodule "NoMount"]
 	path = NoMount
-	url = git@github.com:maxsteeel/nomount
+	url = https://github.com/maxsteeel/nomount
